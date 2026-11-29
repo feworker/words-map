@@ -64,3 +64,7 @@ SDK从src/vendor动态import，生产构建生成独立118KB JS chunk（gzip约4
 
 ## 公网部署
 GitHub仓库 https://github.com/feworker/words-map ，main推送自动运行Pages workflow。构建只依赖仓库data/目录，不需要本机其他项目。所有资源以Vite BASE_URL访问/words-map/，模型首次点击下载并按origin/path缓存。
+
+## iPad 主屏幕
+
+Safari分享菜单“添加到主屏幕”使用专用AB书本/轨道图标，名称为单词小宇宙。apple-touch-icon提供180/167/152px；manifest另含192/512px，standalone启动范围为/words-map/。图标SVG是token化项目插图，导出PNG保持不透明背景，由系统裁圆角。不承诺离线网站或推送；已存在的快捷图标可能需要删除并重新添加。

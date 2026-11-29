@@ -113,3 +113,12 @@
 14. npm run build与npm test通过。
 15. 同一HomePage和localhost:5178，无新页面。
 16. compact-1280.png真实页查看，菜单紧凑、介绍区消失，主图直接接在下方；已有功能未改变。
+
+## 主屏幕图标
+
+1–4. 不更改页面布局/密度/组件；专用图标SVG只从内部token消费颜色，源SVG保留。
+5. 主屏幕资源采用/words-map/基路径，不更改页面响应式/scrollbar。
+6. apple-touch-icon 152/167/180 PNG；manifest 192/512，start_url/scope一致。项目AB书本+轨道插图，非emoji，favicon仍为原lucide意象。
+7–13. 不新增交互、动画或翻译范围；中文主屏幕名称。图标180px已独立视觉查看，主体留安全边距，背景不透明。
+14. npm run build通过，PNG通过本地Playwright渲染真实SVG导出。
+15–16. 首页head加标记，独立manifest；部署后核对公开HTML、manifest及全部PNG。实体iPad“添加到主屏幕”的系统界面未实测，不将资源验证当作实体安装验证。

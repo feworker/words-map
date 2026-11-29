@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+ <style>:root{--primary:158 48% 25%;--paper:40 33% 97%;--mint:155 32% 91%;--sun:41 65% 78%;color:hsl(var(--primary))}.paper{fill:hsl(var(--paper))}.mint{fill:hsl(var(--mint))}.sun{fill:hsl(var(--sun))}</style>
+ <rect width="512" height="512" class="paper"/>
+ <circle cx="256" cy="246" r="180" class="mint"/>
+ <ellipse cx="256" cy="246" rx="215" ry="135" transform="rotate(-24 256 246)" fill="none" stroke="currentColor" stroke-width="8" opacity=".28"/>
+ <circle cx="432" cy="134" r="22" class="sun"/><circle cx="75" cy="345" r="14" fill="currentColor"/>
+ <g stroke="currentColor" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M256 178c-26-25-67-28-118-18v176c51-10 92-7 118 18 26-25 67-28 118-18V160c-51-10-92-7-118 18Z" class="paper"/>
+  <path d="M256 180v171" fill="none"/>
+ </g>
+ <g fill="currentColor" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle"><text x="194" y="268" font-size="68">A</text><text x="312" y="268" font-size="68">B</text></g>
+ <path d="M174 302h40m78 0h40" stroke="currentColor" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+ <path d="m110 108 5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" class="sun"/>
+ <path d="m386 380 4 11 11 4-11 4-4 11-4-11-11-4 11-4Z" fill="currentColor" opacity=".5"/>
+</svg>

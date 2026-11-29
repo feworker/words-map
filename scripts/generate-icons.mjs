@@ -1,0 +1,2 @@
+import { chromium } from 'playwright';import fs from 'node:fs';
+const svg=fs.readFileSync('public/icons/english-universe.svg','utf8');const browser=await chromium.launch();const page=await browser.newPage({deviceScaleFactor:1});for(const size of [152,167,180,192,512]){await page.setViewportSize({width:size,height:size});await page.setContent(`<style>html,body{margin:0;width:100%;height:100%;overflow:hidden}svg{width:100%;height:100%;display:block}</style>${svg}`);await page.screenshot({path:`public/icons/icon-${size}.png`});}await browser.close();

@@ -1,0 +1,23 @@
+{
+  "id": "/words-map/",
+  "name": "单词小宇宙 · 英语关联记忆",
+  "short_name": "单词小宇宙",
+  "lang": "zh-CN",
+  "start_url": "/words-map/",
+  "scope": "/words-map/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
