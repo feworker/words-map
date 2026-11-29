@@ -1,4 +1,5 @@
 const zh = {
+ addWordBookmark:'收藏 {word}', removeWordBookmark:'取消收藏 {word}',
  audioLoading:'首次准备语音 · {n}%', audioReady:'tiny-voca 语音已就绪', audioSpeaking:'正在朗读：{text}', audioFailed:'语音未能播放，请重试；若浏览器阻止音频，请再次点击朗读。', audioStop:'停止', audioRetry:'重试朗读',
  useTogether:'从单词到表达', usageTitle:'放进句子里一起记', usageHint:'看搭配、读例句，再试着换一个合适的词。', usageSubstitute:'可替换句型', usageCollocation:'常用搭配', usageFixed:'整块记表达', usageMore:'展开本组全部用法', usageLess:'收起用法', usagePending:'这一组的用法还在补充', usagePendingHint:'同主题不表示用法相同，暂不自动套句型。可以换一组关联看看。', usageSpeak:'朗读例句：{text}', usageReveal:'看中文答案', usageHide:'遮住中文答案',
   allBrowse:'全词库', book:'按课本', browseCount:'已显示 {n} / {total} 个词', coverage:'{n} 个词，全部可探索', nextGroup:'下一组', previousGroup:'上一组', groupPage:'第 {n} / {total} 组', loadMore:'再看 60 个词',

@@ -68,3 +68,5 @@ GitHub仓库 https://github.com/feworker/words-map ，main推送自动运行Page
 ## iPad 主屏幕
 
 Safari分享菜单“添加到主屏幕”使用专用AB书本/轨道图标，名称为单词小宇宙。apple-touch-icon提供180/167/152px；manifest另含192/512px，standalone启动范围为/words-map/。图标SVG是token化项目插图，导出PNG保持不透明背景，由系统裁圆角。不承诺离线网站或推送；已存在的快捷图标可能需要删除并重新添加。
+
+手动收藏：中心词、关联词卡片、全词库/搜索结果均可直接点击书签收藏或取消；不改变当前词图。复习篮实时显示，状态保存本浏览器，刷新保留。收藏按钮用勾选和浅底色表示已收藏。

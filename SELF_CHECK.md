@@ -122,3 +122,11 @@
 7–13. 不新增交互、动画或翻译范围；中文主屏幕名称。图标180px已独立视觉查看，主体留安全边距，背景不透明。
 14. npm run build通过，PNG通过本地Playwright渲染真实SVG导出。
 15–16. 首页head加标记，独立manifest；部署后核对公开HTML、manifest及全部PNG。实体iPad“添加到主屏幕”的系统界面未实测，不将资源验证当作实体安装验证。
+
+## 手动收藏扩充
+
+1–4. 关联节点增加兄弟收藏按钮，不嵌套导航按钮；桌面32px/手机44px，CVA/ref/cn保留，颜色只用tokens。手机bookmarks-mobile.png已视觉查看。
+5–8. 390px无横溢；Bookmark/Check来自lucide，选中勾选+浅底，aria-pressed与中文名称随状态变化。title/favicon不变。
+9–13. 按钮可键盘访问；浅深axe AA零违例，不新增overlay/动画/emoji；原焦点与滚动规则保留。
+14–16. build成功；bookmarks.mjs验证节点收藏不切中心词、刷新保留、全词库收藏/取消、复习篮联动。真实手机尺寸截图已查看，同一HomePage。
+收藏仍仅本浏览器localStorage；没有账号同步，实体iPad未实测。
