@@ -1,4 +1,5 @@
 const zh = {
+ backupSave:'保存收藏', backupExport:'导出备份', backupImport:'导入恢复', backupImporting:'正在导入', backupSaved:'收藏已保存到当前浏览器。', backupExported:'已准备备份文件，请保存到“文件”中。', backupImported:'已合并 {n} 个收藏，跳过 {skipped} 个词库外词条。', backupInvalid:'备份文件格式不正确或超过 2 MB，已有收藏未改变。', backupAuto:'收藏自动保存在当前浏览器。导出到“文件”可备份或换设备恢复；导入只合并，不删除已有收藏。', backupSaveFailed:'当前浏览器无法可靠保存收藏，请立即导出备份；不要刷新或关闭页面。',
  addWordBookmark:'收藏 {word}', removeWordBookmark:'取消收藏 {word}',
  audioLoading:'首次准备语音 · {n}%', audioReady:'tiny-voca 语音已就绪', audioSpeaking:'正在朗读：{text}', audioFailed:'语音未能播放，请重试；若浏览器阻止音频，请再次点击朗读。', audioStop:'停止', audioRetry:'重试朗读',
  useTogether:'从单词到表达', usageTitle:'放进句子里一起记', usageHint:'看搭配、读例句，再试着换一个合适的词。', usageSubstitute:'可替换句型', usageCollocation:'常用搭配', usageFixed:'整块记表达', usageMore:'展开本组全部用法', usageLess:'收起用法', usagePending:'这一组的用法还在补充', usagePendingHint:'同主题不表示用法相同，暂不自动套句型。可以换一组关联看看。', usageSpeak:'朗读例句：{text}', usageReveal:'看中文答案', usageHide:'遮住中文答案',

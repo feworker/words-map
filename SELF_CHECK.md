@@ -130,3 +130,13 @@
 9–13. 按钮可键盘访问；浅深axe AA零违例，不新增overlay/动画/emoji；原焦点与滚动规则保留。
 14–16. build成功；bookmarks.mjs验证节点收藏不切中心词、刷新保留、全词库收藏/取消、复习篮联动。真实手机尺寸截图已查看，同一HomePage。
 收藏仍仅本浏览器localStorage；没有账号同步，实体iPad未实测。
+
+## 收藏保存与备份
+
+1–4. 复习篮backup feature组合现有Button与原生文件输入；没有新primitive视觉边界，44px触点、token颜色/radius不变。
+5. backup-mobile.png真实390px页已查看，无横溢，工具按钮可换行。
+6–8. Save/Download/Upload/Check为lucide，中文标签由i18n，成功/失败分别status/alert，title/favicon不变。
+9. 操作按钮可Tab，文件选择走系统界面，不自建overlay。
+10–13. backup浅深axe AA零违例；存储失败、文件非法均可恢复，不新增动画/emoji。实际系统iPad文件选择未实测。
+14. build与backup.mjs/bookmarks.mjs通过：刷新恢复、下载真实文件、跨browser context导入合并、非法文件不改变状态、不可写存储提示。
+15–16. 同一HomePage/words-map基路径，旧存储key兼容。已查看错误态及收藏列表；不声称浏览器清理后还能自动找回，导出才是独立备份。
