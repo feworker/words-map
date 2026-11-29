@@ -7,13 +7,13 @@
 ```bash
 npm install
 npm run dev
-# http://localhost:5178/
+# http://localhost:5178/words-map/
 npm run build
 npm test
 node tests/extra.mjs
 ```
 
-访问 Vite 服务而不是双击 index.html；发布 `dist/` 的静态目录即可。当前未发布到公网，未改动 words-plan 已有网站。
+访问 Vite 服务而不是双击 index.html；发布 `dist/` 的静态目录即可。公网：https://feworker.github.io/words-map/ 。未改动 words-plan 已有网站。
 
 ## 学习交互
 
@@ -61,3 +61,6 @@ SDK从src/vendor动态import，生产构建生成独立118KB JS chunk（gzip约4
 资源取自本地feworker/tiny-voca-web-sdk v0.1.0发行产物；许可、NOTICE、UPSTREAM和第三方许可在public/tts。音标许可public/IPA-LICENSE。部署需HTTPS或localhost，并允许Blob Worker；首次下载仍需静态资源连接，缓存可被浏览器清理，不宣称整个网站已离线缓存。
 
 验证：`node tests/tts.mjs`实际捕获24kHz非空PCM播放、模型仅请求一次、重播/停止后重播、刷新缓存、IPA全量；`node tests/tts-errors.mjs`验证下载失败重试/初始化中止。真实扬声器音质及实体Safari/iPad未验证。
+
+## 公网部署
+GitHub仓库 https://github.com/feworker/words-map ，main推送自动运行Pages workflow。构建只依赖仓库data/目录，不需要本机其他项目。所有资源以Vite BASE_URL访问/words-map/，模型首次点击下载并按origin/path缓存。
